@@ -50,5 +50,5 @@ document.addEventListener('DOMContentLoaded', () => {
     const subjectForm = document.getElementById('subjectForm');
     if (subjectForm) {
         subjectForm.addEventListener('submit', addSubject);
-    } 
+    }  
 });
